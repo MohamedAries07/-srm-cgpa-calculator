@@ -1,73 +1,61 @@
-# React + TypeScript + Vite
+<div align="center">
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# 🎓 SRM CGPA Calculator
 
-Currently, two official plugins are available:
+### 🚀 Calculate Your CGPA Instantly with Accuracy
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+<p align="center">
+  <img src="https://img.shields.io/github/stars/MohamedAries07/-srm-cgpa-calculator?style=for-the-badge&logo=github" />
+  <img src="https://img.shields.io/github/forks/MohamedAries07/-srm-cgpa-calculator?style=for-the-badge&logo=github" />
+  <img src="https://img.shields.io/github/license/MohamedAries07/-srm-cgpa-calculator?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Status-Active-success?style=for-the-badge" />
+</p>
 
-## React Compiler
+<p align="center">
+  <b>A modern web-based CGPA calculator designed for SRM University students.</b>
+</p>
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+</div>
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## ✨ Features
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+✅ Semester GPA Calculation  
+✅ Overall CGPA Calculation  
+✅ Clean & Responsive UI  
+✅ Fast & Accurate Results  
+✅ Mobile-Friendly Design  
+✅ Easy-to-Use Interface  
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+---
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+## 🖥️ Tech Stack
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+| Technology | Usage |
+|------------|--------|
+| 🌐 HTML5 | Structure |
+| 🎨 CSS3 | Styling |
+| ⚡ JavaScript | Logic & Calculations |
+| 📱 Responsive Design | Mobile Compatibility |
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+---
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+## 📸 Preview
+
+<div align="center">
+
+### 📊 Calculate GPA & CGPA in Seconds
+
+<img src="https://via.placeholder.com/900x450?text=SRM+CGPA+Calculator+Preview" width="90%">
+
+</div>
+
+---
+
+## 🚀 Getting Started
+
+### Clone the Repository
+
+```bash
+git clone https://github.com/MohamedAries07/-srm-cgpa-calculator.git
